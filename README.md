@@ -90,7 +90,9 @@ bike-sharing-demand-prediction/
 │   └── 03_modeling.ipynb                          # Nested Time-Series CV, PyTorch/Optuna & final test
 ├── src/
 │   └── app.py                                     # Streamlit web application for real-time inference
+├── .dockerignore                                  # Excludes datasets, notebooks & .venv from Docker build
 ├── .gitignore                                     # Git ignore rules (excludes .venv/)
+├── Dockerfile                                     # Container recipe for reproducible deployment
 ├── README.md                                      # Project documentation
 └── requirements.txt                               # Strict pinned dependencies for Cloud & Docker
 ```
