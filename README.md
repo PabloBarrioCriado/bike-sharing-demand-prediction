@@ -101,7 +101,7 @@ bike-sharing-demand-prediction/
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/PabloBarrioCriado/bike-sharing-demand-prediction.git](https://github.com/PabloBarrioCriado/bike-sharing-demand-prediction.git)
+   git clone https://github.com/PabloBarrioCriado/bike-sharing-demand-prediction.git
    cd bike-sharing-demand-prediction
    ```
 
